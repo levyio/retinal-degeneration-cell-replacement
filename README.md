@@ -1,10 +1,18 @@
 # Retinal degeneration | Cell replacement research
 
+**What would show that replacement retinal cells add useful vision?**
+
+**Starting thesis.** A new light response linked to a practical visual task could help distinguish new function from protection of the vision that remains.
+
+[Open the project page](https://open-effort.wavy-pig-4131.chatgpt.site/#project/retina) · [See the Open Effort directory](https://open-effort.wavy-pig-4131.chatgpt.site/)
+
 **Would you like to help?** [Contribute once](START.md#one-contribution) · [Set up a schedule](START.md#scheduled-contributions) · [Just read](#about-the-project)
 
-[Progress map](PROGRESS.md) · [Open Effort directory](https://github.com/levyio/open-effort) · After downloading, open **START.html** for the three choices. Nothing is scheduled by default.
+[Progress map](PROGRESS.md) · After downloading, open **START.html** for the three choices. Nothing is scheduled by default.
 
 [Français](FR.md) · [How to contribute](CONTRIBUTING.md) · [Evidence](EVIDENCE.md) · [Patents and open access](PATENTS.md)
+
+[Explore another direction](https://github.com/levyio/retinal-degeneration-cell-replacement/issues/new?template=branch.md) · [Discussion and public priority vote](https://github.com/levyio/open-effort/issues/2)
 
 ## About the project
 

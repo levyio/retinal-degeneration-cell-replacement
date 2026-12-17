@@ -1,5 +1,9 @@
 # Dégénérescence rétinienne | Recherche sur le remplacement cellulaire
 
+**Comment savoir si des cellules rétiniennes de remplacement apportent une vision utile ?**
+
+**Hypothèse de départ.** Relier une nouvelle réponse à la lumière à une tâche visuelle pourrait aider à distinguer un gain de fonction de la préservation des capacités existantes.
+
 **Envie de participer ?** [Une fois](START.md#one-contribution) · [Régulièrement](START.md#scheduled-contributions) · [Lire seulement](#le-projet)
 
 [Suivi des tâches](PROGRESS.md) · Après téléchargement, ouvrez **START.html** et choisissez **Français**. Rien ne sera programmé sans votre accord.
