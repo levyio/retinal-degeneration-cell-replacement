@@ -1,4 +1,6 @@
-# Retinal degeneration | Cell replacement research
+# Retinal Degeneration
+
+**Retinal cell replacement research**
 
 **What would show that replacement retinal cells add useful vision?**
 
