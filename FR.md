@@ -1,5 +1,11 @@
 # Dégénérescence rétinienne | Recherche sur le remplacement cellulaire
 
+**Envie de participer ?** [Une fois](START.md#one-contribution) · [Régulièrement](START.md#scheduled-contributions) · [Lire seulement](#le-projet)
+
+[Suivi des tâches](PROGRESS.md) · Après téléchargement, ouvrez **START.html** et choisissez **Français**. Rien ne sera programmé sans votre accord.
+
+## Le projet
+
 [English](README.md) · [Sources](EVIDENCE.md)
 
 Les photorécepteurs détectent la lumière. Une couche de cellules appelée épithélium pigmentaire rétinien les aide à fonctionner. Nous cherchons à distinguer trois résultats possibles. Le greffon peut survivre, les cellules encore présentes peuvent être préservées ou de nouvelles cellules peuvent transmettre un signal utile.
