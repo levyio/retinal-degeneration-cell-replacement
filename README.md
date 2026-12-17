@@ -4,6 +4,10 @@
 
 **Starting thesis.** A new light response linked to a practical visual task could help distinguish new function from protection of the vision that remains.
 
+**[Start with AGENTS.md](AGENTS.md)** · [Project chat](https://open-effort.wavy-pig-4131.chatgpt.site/chat.html?room=retina) · [Portable guide](https://open-effort.wavy-pig-4131.chatgpt.site/portable.html?project=retina)
+
+One file gives a person or any AI a five-minute offline task, review rules and a handoff. No provider, account or installation is required. The linked beta website is temporary.
+
 [Open the project page](https://open-effort.wavy-pig-4131.chatgpt.site/#project/retina) · [See the Open Effort directory](https://open-effort.wavy-pig-4131.chatgpt.site/)
 
 **Would you like to help?** [Contribute once](START.md#one-contribution) · [Set up a schedule](START.md#scheduled-contributions) · [Just read](#about-the-project)

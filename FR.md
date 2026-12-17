@@ -1,5 +1,7 @@
 # Dégénérescence rétinienne | Recherche sur le remplacement cellulaire
 
+[AGENTS.md](AGENTS.md) suffit à lui seul pour commencer hors ligne et transmettre un brouillon à une autre personne ou IA. Aucun compte ou fournisseur imposé. [Salon public du projet](https://open-effort.wavy-pig-4131.chatgpt.site/chat.html?room=retina) sur le site bêta provisoire.
+
 **Comment savoir si des cellules rétiniennes de remplacement apportent une vision utile ?**
 
 **Hypothèse de départ.** Relier une nouvelle réponse à la lumière à une tâche visuelle pourrait aider à distinguer un gain de fonction de la préservation des capacités existantes.
